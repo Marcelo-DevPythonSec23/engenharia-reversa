@@ -1,3 +1,92 @@
+# Engenharia Reversa de Smart TV TCL — Analise de Sistema Embarcado e Rede
+
+> Projeto independente de pesquisa em sistemas embarcados, Android, analise de trafego de rede e investigacao tecnica.
+
+**Status (2026-12-05): FASE 2 CONCLUIDA** — investigacao documentada com evidencia verificavel; acesso privilegiado ainda pendente (ver Limitacoes).
+
+## Atualizacao 2026-12-05 — organizacao do repositorio
+
+Este repositorio foi reorganizado para separar documentacao, relatorios e evidencias:
+
+| Pasta | Conteudo |
+|---|---|
+| `docs/` | `agents.md-original.md` (papeis e formato), `context.md`, `memory.md` (fatos duraveis), `manual-rt2841-referencias.md` (manual de servico) |
+| `reports/` | 11 relatorios tecnicos + `MASTER_REPORT.yaml` (formato consolidado) |
+| `evidence/2026-10-28/` | primeira coleta ao vivo |
+| `evidence/2026-11-19/` | coleta ao vivo (18 arquivos, hashes conferidos) |
+| `evidence/2026-12-04/` | coleta ao vivo + analises (arquivos com SHA-256 verificados) |
+| `sources/` | procedencia da fonte oficial do kernel RTD2841 (tarball excluido do git por limite de 100 MB do GitHub; hash preservado) |
+
+Integridade: hashes SHA-256 de todas as evidencias em `evidence/2026-12-04/SHA256SUMS.txt` e resumo em `MANIFEST.sha256`.
+
+## Resumo do dispositivo (verificado)
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Modelo | UnionTV / 2K18FHDATV (modelo comercial nao verificado) | getprop |
+| SoC/placa | Realtek RTD2841 (`ro.product.board`), hardware `rtd284x` | getprop/cpuinfo |
+| CPU | 4x Cortex-A53 ARMv7 (32 bits, `armv7l`) | cpuinfo |
+| Kernel | 4.4.3+ (build 27/01/2021) | uname |
+| SO | Android 9 (SDK 28), build `user`/`release-keys` | getprop |
+| RAM | ~1,37 GiB (MemAvailable ~621 MiB) | meminfo |
+| Armazenamento | eMMC, 13 particoes nomeadas; `/data` 4,2G | df/by-name |
+| IP atual | `192.168.1.29/24` (agents.md), MAC `f0:a3:b2:63:3c:7f` | coleta ao vivo 2026-12-04 |
+| Acesso | ADB TCP 5555 autorizado; `uid=2000(shell)`; SELinux Enforcing | id/getenforce |
+
+## Estado por vertente (agents.md)
+
+| Funcao | Status | Entregavel |
+|---|---|---|
+| 1 Coordinator | concluida | `reports/MASTER_REPORT.yaml` |
+| 2 ADB Recon | concluida | `evidence/*` |
+| 3 Rede | concluida | relatorio 2026-11-19 + adendos |
+| 4 Firmware/FS Triage | concluida | secao 5 do audit |
+| 5 Binary Analyst | concluida | `reports/BINARY_ANALYSIS.md`, `reports/DEX_ANALYSIS.md` |
+| 6 Linux Porting | concluida | `reports/KERNEL_SOURCE_ACQUISITION.md`, `reports/PLATFORM_HARDWARE_ANALYSIS.md` |
+| 7 Server Suitability | concluida | `reports/SERVER_SUITABILITY.md` |
+| 8 Evidence Reviewer | concluida | veredito no audit |
+
+## Limitacoes atuais (explicitas)
+
+- **Sem acesso privilegiado**: shell `uid=2000`, sem `su`, sem leitura de `/proc/partitions`, `/proc/cmdline` ou dos diretorios `/vendor`, `/system`, `/tclconfig` etc. (SELinux nega ao shell).
+- **Sem imagem de firmware**: nenhuma particao foi copiada; o kernel oficial TCL foi adquirido do GitHub (TCLOpenSource/rtk2841), mas o firmware do aparelho nao.
+- **Bootloader travado** nas propriedades de boot; a politica de desbloqueio OEM esta **permitida e habilitada** nas configuracoes do aparelho (toggle verificado em 2026-12-04), mas a interface de desbloqueio (ferramenta padrao vs. proprietaria Realtek) **nao foi verificada** — exige cabo USB ate o host.
+- **Serial `ttyS0` documentado** (cmdline oficial `console=ttyS0,115200`; UART @`0x18062300`), mas **sem acesso fisico** (pesquisador nao tem equipamento para abrir a TV).
+- **Menu de fabrica**: identificado e aberto via ADB, protegido por dialogo "Enter Password" (`input_initPsd`) cujo verificador nao e acessivel ao shell.
+- **Controle remoto indisponivel** no momento — bloqueia a sequencia `1950` (Design Mode com `ADB OFF/ON`, manual RT2841).
+- **Build #18/2021 do kernel**: mais novo que a arvore publica; diffs desconhecidos sem o dtb/config do aparelho.
+- Nao houve exploracao de vulnerabilidades, descriptografia de trafego nem acesso root.
+
+## Metas / proximos passos
+
+1. Retomar com o controle remoto: `1950` -> Design Mode -> `ADB ON`/`UartEnable` (manual RT2841, pag. 22) — sem perda de dados.
+2. Descobrir a interface do bootloader (desbloqueio por ferramenta padrao ou proprietaria Realtek) — requer cabo USB TV<->host (identificar a porta de servico).
+3. Com acesso privilegiado: backup com hash de todas as particoes antes de qualquer modificacao.
+4. Substituicao do SO por Linux (plano em `reports/PLATFORM_HARDWARE_ANALYSIS.md`) com recuperacao via serial `ttyS0`.
+5. Uso como servidor conforme `reports/SERVER_SUITABILITY.md`.
+
+Plano de retomada completo: `reports/RESTART_PLAN.md`.
+
+## Indice de relatorios
+
+| Relatorio | Conteudo |
+|---|---|
+| `INITIAL_EVIDENCE_AUDIT.md` | auditoria das evidencias + divergencia de IPs + adendos |
+| `EVIDENCE_LIVE_2026-12-04.md` | coleta ao vivo em .29 + atribuicao de portas + interfaces web |
+| `KERNEL_SOURCE_ACQUISITION.md` | fonte oficial do kernel RTD2841 (hashes, verificacoes) |
+| `PLATFORM_HARDWARE_ANALYSIS.md` | device tree decompiado + matriz de drivers |
+| `BINARY_ANALYSIS.md` | manifestos AXML, libs ARM, simbolos, stack vdog |
+| `DEX_ANALYSIS.md` | 974 classes descompiladas (JADX), payload cifrado |
+| `SERVER_SUITABILITY.md` | veredito por servico (viavel condicionalmente) |
+| `FACTORY_PATH.md` | menu de fabrica: ponto de entrada + API FactoryManager |
+| `FACTORY_PASSWORD_FINDINGS.md` | dialogo de senha identificado; buscas executadas |
+| `PRE_UNLOCK_SWEEP.md` | varredura pre-wipe + decisao do pesquisador |
+| `RESTART_PLAN.md` | plano de retomada quando o controle voltar |
+| `MASTER_REPORT.yaml` | consolidado (22 observacoes, formato agents.md) |
+
+---
+*Documentacao original (fase 1, preservada abaixo).*
+
 # Engenharia Reversa de Smart TV TCL — Análise de Sistema Embarcado e Rede
 
 > Projeto independente de pesquisa em sistemas embarcados, Android, análise de tráfego de rede e investigação técnica.

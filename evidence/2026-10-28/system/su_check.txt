@@ -1,0 +1,1 @@
+No standard su/sudo binary in PATH

@@ -1,0 +1,18 @@
+# capturado_em: 2026-11-19T02:16:53-03:00
+# comando: adb shell df -h
+--- INICIO ---
+Filesystem            Size  Used Avail Use% Mounted on
+tmpfs                 702M  616K  701M   1% /dev
+tmpfs                 702M     0  702M   0% /mnt
+/dev/block/mmcblk0p12 1.1G  1.0G   30M  98% /system
+/dev/block/mmcblk0p11 1.2G  902M  293M  76% /vendor
+tmpfs                  20M  3.4M   17M  18% /tmp
+/dev/block/mmcblk0p5  6.7M   56K  6.1M   1% /impdata
+/dev/block/mmcblk0p6   27M  308K   24M   2% /cache
+/dev/block/mmcblk0p7   22M  2.1M   18M  11% /userdata
+/dev/block/mmcblk0p8  6.7M   65K  6.1M   2% /persist
+/dev/block/mmcblk0p9   14M  141K   13M   2% /rtdata
+/dev/block/mmcblk0p10  27M   21M  3.7M  85% /tclconfig
+/dev/block/mmcblk0p13 4.2G  2.4G  1.5G  62% /data
+/data/media           4.2G  2.4G  1.5G  62% /storage/emulated
+--- FIM (exit=0) ---

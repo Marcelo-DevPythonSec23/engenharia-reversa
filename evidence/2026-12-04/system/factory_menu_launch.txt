@@ -1,0 +1,6 @@
+# capturado_em: 2026-12-04T16:54:21-03:00
+# comando: adb shell am start -a com.tcl.factory.intent.action.FACTORYMENU
+Starting: Intent { act=com.tcl.factory.intent.action.FACTORYMENU }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+# comando: adb shell dumpsys window | grep mCurrentFocus
+  mCurrentFocus=Window{fc5641c u0 com.tcl.factory.view/com.tcl.factory.view.MainMenu}

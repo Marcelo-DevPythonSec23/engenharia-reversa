@@ -1,0 +1,1 @@
+Linux version 4.4.3+ (zhangrui8@ubuntu-199147) (gcc version 5.4.1 20160606 (Realtek ASDK-5.4.1 Build 2485) ) #18 SMP PREEMPT Wed Jan 27 21:55:36 CST 2021

@@ -1,0 +1,2 @@
+    mFocusedApp=Token{4047a31 ActivityRecord{9cfd6d8 u0 com.tcl.factory.view/.MainMenu t9839}}
+  mCurrentFocus=Window{fc5641c u0 com.tcl.factory.view/com.tcl.factory.view.MainMenu}

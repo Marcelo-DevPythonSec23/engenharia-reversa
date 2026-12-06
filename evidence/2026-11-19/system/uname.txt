@@ -1,0 +1,5 @@
+# capturado_em: 2026-11-19T02:16:33-03:00
+# comando: adb shell uname -a
+--- INICIO ---
+Linux localhost 4.4.3+ #18 SMP PREEMPT Wed Jan 27 21:55:36 CST 2021 armv7l
+--- FIM ---

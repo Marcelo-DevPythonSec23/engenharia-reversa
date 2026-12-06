@@ -1,0 +1,3759 @@
+Name:	BT Service Call
+State:	S (sleeping)
+Tgid:	838
+Ngid:	0
+Pid:	1002
+PPid:	224
+TracerPid:	0
+Uid:	1002	1002	1002	1002
+Gid:	1002	1002	1002	1002
+FDSize:	256
+Groups:	1002 1002 1016 3001 3002 3003 3005 3007 3010 3011 9997 9997 
+VmPeak:	  978796 kB
+VmSize:	  924148 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   87368 kB
+VmRSS:	   12036 kB
+VmData:	  200520 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   96552 kB
+VmPTE:	     294 kB
+VmPMD:	       0 kB
+VmSwap:	    9772 kB
+Threads:	37
+SigQ:	8/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000080001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000001800802400
+CapPrm:	0000001800802400
+CapEff:	0000001800802400
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	60
+nonvoluntary_ctxt_switches:	55
+Name:	rcu_sched
+State:	S (sleeping)
+Tgid:	10
+Ngid:	0
+Pid:	10
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	8036
+nonvoluntary_ctxt_switches:	66
+Name:	Binder:1092_1
+State:	S (sleeping)
+Tgid:	1092
+Ngid:	0
+Pid:	1129
+PPid:	224
+TracerPid:	0
+Uid:	10015	10015	10015	10015
+Gid:	10015	10015	10015	10015
+FDSize:	256
+Groups:	1007 3001 3002 3003 9997 20015 50015 
+VmPeak:	  978256 kB
+VmSize:	  903852 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   84572 kB
+VmRSS:	   22136 kB
+VmData:	  188436 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   92536 kB
+VmPTE:	     284 kB
+VmPMD:	       0 kB
+VmSwap:	    9100 kB
+Threads:	26
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	40
+nonvoluntary_ctxt_switches:	1
+Name:	RenderThread
+State:	S (sleeping)
+Tgid:	865
+Ngid:	0
+Pid:	1244
+PPid:	224
+TracerPid:	0
+Uid:	10016	10016	10016	10016
+Gid:	10016	10016	10016	10016
+FDSize:	256
+Groups:	1023 1065 3001 3002 3006 9997 20016 50016 
+VmPeak:	  986204 kB
+VmSize:	  954972 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  105808 kB
+VmRSS:	   16612 kB
+VmData:	  195756 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91304 kB
+VmPTE:	     316 kB
+VmPMD:	       0 kB
+VmSwap:	   12496 kB
+Threads:	31
+SigQ:	1/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000080001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	56
+nonvoluntary_ctxt_switches:	89
+Name:	pool-3-thread-1
+State:	S (sleeping)
+Tgid:	865
+Ngid:	0
+Pid:	1263
+PPid:	224
+TracerPid:	0
+Uid:	10016	10016	10016	10016
+Gid:	10016	10016	10016	10016
+FDSize:	256
+Groups:	1023 1065 3001 3002 3006 9997 20016 50016 
+VmPeak:	  986204 kB
+VmSize:	  954972 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  105808 kB
+VmRSS:	   16612 kB
+VmData:	  195756 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91304 kB
+VmPTE:	     316 kB
+VmPMD:	       0 kB
+VmSwap:	   12496 kB
+Threads:	31
+SigQ:	1/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	bt_workqueue
+State:	S (sleeping)
+Tgid:	838
+Ngid:	0
+Pid:	1266
+PPid:	224
+TracerPid:	0
+Uid:	1002	1002	1002	1002
+Gid:	1002	1002	1002	1002
+FDSize:	256
+Groups:	1002 1002 1016 3001 3002 3003 3005 3007 3010 3011 9997 9997 
+VmPeak:	  978796 kB
+VmSize:	  924148 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   87368 kB
+VmRSS:	   12036 kB
+VmData:	  200520 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   96552 kB
+VmPTE:	     294 kB
+VmPMD:	       0 kB
+VmSwap:	    9772 kB
+Threads:	37
+SigQ:	8/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000080001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000001800802400
+CapPrm:	0000001800802400
+CapEff:	0000001800802400
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	11
+nonvoluntary_ctxt_switches:	1
+Name:	BluetoothAvrcpH
+State:	S (sleeping)
+Tgid:	838
+Ngid:	0
+Pid:	1291
+PPid:	224
+TracerPid:	0
+Uid:	1002	1002	1002	1002
+Gid:	1002	1002	1002	1002
+FDSize:	256
+Groups:	1002 1002 1016 3001 3002 3003 3005 3007 3010 3011 9997 9997 
+VmPeak:	  978796 kB
+VmSize:	  924148 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   87368 kB
+VmRSS:	   12036 kB
+VmData:	  200520 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   96552 kB
+VmPTE:	     294 kB
+VmPMD:	       0 kB
+VmSwap:	    9772 kB
+Threads:	37
+SigQ:	8/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000001800802400
+CapPrm:	0000001800802400
+CapEff:	0000001800802400
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	9
+nonvoluntary_ctxt_switches:	6
+Name:	com.tcl.tv
+State:	S (sleeping)
+Tgid:	1378
+Ngid:	0
+Pid:	1378
+PPid:	224
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	256
+Groups:	1000 1007 1023 1065 2001 3001 3002 3003 9997 9997 
+VmPeak:	 1050248 kB
+VmSize:	 1018956 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  130668 kB
+VmRSS:	   23640 kB
+VmData:	  230308 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	  129592 kB
+VmPTE:	     378 kB
+VmPMD:	       0 kB
+VmSwap:	   12540 kB
+Threads:	61
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1642
+nonvoluntary_ctxt_switches:	1007
+Name:	FinalizerDaemon
+State:	S (sleeping)
+Tgid:	1363
+Ngid:	0
+Pid:	1394
+PPid:	224
+TracerPid:	0
+Uid:	1068	1068	1068	1068
+Gid:	1068	1068	1068	1068
+FDSize:	256
+Groups:	1068 9997 9997 
+VmPeak:	  970236 kB
+VmSize:	  879716 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   63396 kB
+VmRSS:	    9560 kB
+VmData:	  171268 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91112 kB
+VmPTE:	     238 kB
+VmPMD:	       0 kB
+VmSwap:	    7884 kB
+Threads:	12
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	8
+nonvoluntary_ctxt_switches:	2
+Name:	HeapTaskDaemon
+State:	S (sleeping)
+Tgid:	1363
+Ngid:	0
+Pid:	1396
+PPid:	224
+TracerPid:	0
+Uid:	1068	1068	1068	1068
+Gid:	1068	1068	1068	1068
+FDSize:	256
+Groups:	1068 9997 9997 
+VmPeak:	  970236 kB
+VmSize:	  879716 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   63396 kB
+VmRSS:	    9560 kB
+VmData:	  171268 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91112 kB
+VmPTE:	     238 kB
+VmPMD:	       0 kB
+VmSwap:	    7884 kB
+Threads:	12
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	7
+nonvoluntary_ctxt_switches:	3
+Name:	Binder:1363_1
+State:	S (sleeping)
+Tgid:	1363
+Ngid:	0
+Pid:	1398
+PPid:	224
+TracerPid:	0
+Uid:	1068	1068	1068	1068
+Gid:	1068	1068	1068	1068
+FDSize:	256
+Groups:	1068 9997 9997 
+VmPeak:	  970236 kB
+VmSize:	  879716 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   63396 kB
+VmRSS:	    9560 kB
+VmData:	  171268 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91112 kB
+VmPTE:	     238 kB
+VmPMD:	       0 kB
+VmSwap:	    7884 kB
+Threads:	12
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	4
+nonvoluntary_ctxt_switches:	2
+Name:	recommendations
+State:	S (sleeping)
+Tgid:	1399
+Ngid:	0
+Pid:	1399
+PPid:	224
+TracerPid:	0
+Uid:	10024	10024	10024	10024
+Gid:	10024	10024	10024	10024
+FDSize:	256
+Groups:	3003 9997 20024 50024 
+VmPeak:	  983384 kB
+VmSize:	  946056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  102196 kB
+VmRSS:	   30392 kB
+VmData:	  207940 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   97832 kB
+VmPTE:	     324 kB
+VmPMD:	       0 kB
+VmSwap:	    9604 kB
+Threads:	38
+SigQ:	1/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	21307
+nonvoluntary_ctxt_switches:	1704
+Name:	migration/1
+State:	S (sleeping)
+Tgid:	13
+Ngid:	0
+Pid:	13
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	2
+Cpus_allowed_list:	1
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	299
+nonvoluntary_ctxt_switches:	2
+Name:	FinalizerDaemon
+State:	S (sleeping)
+Tgid:	1378
+Ngid:	0
+Pid:	1411
+PPid:	224
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	256
+Groups:	1000 1007 1023 1065 2001 3001 3002 3003 9997 9997 
+VmPeak:	 1050248 kB
+VmSize:	 1018956 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  130668 kB
+VmRSS:	   23640 kB
+VmData:	  230308 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	  129592 kB
+VmPTE:	     378 kB
+VmPMD:	       0 kB
+VmSwap:	   12540 kB
+Threads:	61
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	33
+nonvoluntary_ctxt_switches:	2
+Name:	ReferenceQueueD
+State:	S (sleeping)
+Tgid:	1399
+Ngid:	0
+Pid:	1429
+PPid:	224
+TracerPid:	0
+Uid:	10024	10024	10024	10024
+Gid:	10024	10024	10024	10024
+FDSize:	256
+Groups:	3003 9997 20024 50024 
+VmPeak:	  983384 kB
+VmSize:	  946056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  102196 kB
+VmRSS:	   30392 kB
+VmData:	  207940 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   97832 kB
+VmPTE:	     324 kB
+VmPMD:	       0 kB
+VmSwap:	    9604 kB
+Threads:	38
+SigQ:	1/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	158
+nonvoluntary_ctxt_switches:	314
+Name:	FinalizerDaemon
+State:	S (sleeping)
+Tgid:	1399
+Ngid:	0
+Pid:	1430
+PPid:	224
+TracerPid:	0
+Uid:	10024	10024	10024	10024
+Gid:	10024	10024	10024	10024
+FDSize:	256
+Groups:	3003 9997 20024 50024 
+VmPeak:	  983384 kB
+VmSize:	  946056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  102196 kB
+VmRSS:	   30392 kB
+VmData:	  207940 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   97832 kB
+VmPTE:	     324 kB
+VmPMD:	       0 kB
+VmSwap:	    9604 kB
+Threads:	38
+SigQ:	1/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	109
+nonvoluntary_ctxt_switches:	10
+Name:	FinalizerWatchd
+State:	S (sleeping)
+Tgid:	1399
+Ngid:	0
+Pid:	1431
+PPid:	224
+TracerPid:	0
+Uid:	10024	10024	10024	10024
+Gid:	10024	10024	10024	10024
+FDSize:	256
+Groups:	3003 9997 20024 50024 
+VmPeak:	  983384 kB
+VmSize:	  946056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  102196 kB
+VmRSS:	   30392 kB
+VmData:	  207940 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   97832 kB
+VmPTE:	     324 kB
+VmPMD:	       0 kB
+VmSwap:	    9604 kB
+Threads:	38
+SigQ:	1/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	144
+nonvoluntary_ctxt_switches:	3
+Name:	HeapTaskDaemon
+State:	S (sleeping)
+Tgid:	1399
+Ngid:	0
+Pid:	1432
+PPid:	224
+TracerPid:	0
+Uid:	10024	10024	10024	10024
+Gid:	10024	10024	10024	10024
+FDSize:	256
+Groups:	3003 9997 20024 50024 
+VmPeak:	  983384 kB
+VmSize:	  946056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  102196 kB
+VmRSS:	   30392 kB
+VmData:	  207940 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   97832 kB
+VmPTE:	     324 kB
+VmPMD:	       0 kB
+VmSwap:	    9604 kB
+Threads:	38
+SigQ:	1/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	380
+nonvoluntary_ctxt_switches:	1738
+Name:	Jit thread pool
+State:	S (sleeping)
+Tgid:	1420
+Ngid:	0
+Pid:	1442
+PPid:	224
+TracerPid:	0
+Uid:	10001	10001	10001	10001
+Gid:	10001	10001	10001	10001
+FDSize:	256
+Groups:	1005 1007 2001 3001 3002 3003 3006 3007 9997 20001 50001 
+VmPeak:	  976608 kB
+VmSize:	  890740 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   73572 kB
+VmRSS:	   17236 kB
+VmData:	  177544 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91332 kB
+VmPTE:	     260 kB
+VmPMD:	       0 kB
+VmSwap:	    7956 kB
+Threads:	17
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	49
+nonvoluntary_ctxt_switches:	83
+Name:	HeapTaskDaemon
+State:	S (sleeping)
+Tgid:	1420
+Ngid:	0
+Pid:	1454
+PPid:	224
+TracerPid:	0
+Uid:	10001	10001	10001	10001
+Gid:	10001	10001	10001	10001
+FDSize:	256
+Groups:	1005 1007 2001 3001 3002 3003 3006 3007 9997 20001 50001 
+VmPeak:	  976608 kB
+VmSize:	  890740 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   73572 kB
+VmRSS:	   17236 kB
+VmData:	  177544 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91332 kB
+VmPTE:	     260 kB
+VmPMD:	       0 kB
+VmSwap:	    7956 kB
+Threads:	17
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	150
+nonvoluntary_ctxt_switches:	561
+Name:	tify.tv.android
+State:	S (sleeping)
+Tgid:	1456
+Ngid:	0
+Pid:	1456
+PPid:	224
+TracerPid:	0
+Uid:	10071	10071	10071	10071
+Gid:	10071	10071	10071	10071
+FDSize:	256
+Groups:	3001 3002 3003 9997 20071 50071 
+VmPeak:	  978268 kB
+VmSize:	  947416 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  110128 kB
+VmRSS:	   34092 kB
+VmData:	  213912 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   98308 kB
+VmPTE:	     342 kB
+VmPMD:	       0 kB
+VmSwap:	   11244 kB
+Threads:	41
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084fc
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1558
+nonvoluntary_ctxt_switches:	550
+Name:	Binder:1420_2
+State:	S (sleeping)
+Tgid:	1420
+Ngid:	0
+Pid:	1457
+PPid:	224
+TracerPid:	0
+Uid:	10001	10001	10001	10001
+Gid:	10001	10001	10001	10001
+FDSize:	256
+Groups:	1005 1007 2001 3001 3002 3003 3006 3007 9997 20001 50001 
+VmPeak:	  976608 kB
+VmSize:	  890740 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   73572 kB
+VmRSS:	   17236 kB
+VmData:	  177544 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91332 kB
+VmPTE:	     260 kB
+VmPMD:	       0 kB
+VmSwap:	    7956 kB
+Threads:	17
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	559
+nonvoluntary_ctxt_switches:	306
+Name:	Binder:1399_3
+State:	S (sleeping)
+Tgid:	1399
+Ngid:	0
+Pid:	1463
+PPid:	224
+TracerPid:	0
+Uid:	10024	10024	10024	10024
+Gid:	10024	10024	10024	10024
+FDSize:	256
+Groups:	3003 9997 20024 50024 
+VmPeak:	  983384 kB
+VmSize:	  946056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  102196 kB
+VmRSS:	   30392 kB
+VmData:	  207940 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   97832 kB
+VmPTE:	     324 kB
+VmPMD:	       0 kB
+VmSwap:	    9604 kB
+Threads:	38
+SigQ:	1/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2364
+nonvoluntary_ctxt_switches:	178
+Name:	Binder:1363_3
+State:	S (sleeping)
+Tgid:	1363
+Ngid:	0
+Pid:	1465
+PPid:	224
+TracerPid:	0
+Uid:	1068	1068	1068	1068
+Gid:	1068	1068	1068	1068
+FDSize:	256
+Groups:	1068 9997 9997 
+VmPeak:	  970236 kB
+VmSize:	  879716 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   63396 kB
+VmRSS:	    9560 kB
+VmData:	  171268 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91112 kB
+VmPTE:	     238 kB
+VmPMD:	       0 kB
+VmSwap:	    7884 kB
+Threads:	12
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	10
+nonvoluntary_ctxt_switches:	5
+Name:	queued-work-loo
+State:	S (sleeping)
+Tgid:	1363
+Ngid:	0
+Pid:	1469
+PPid:	224
+TracerPid:	0
+Uid:	1068	1068	1068	1068
+Gid:	1068	1068	1068	1068
+FDSize:	256
+Groups:	1068 9997 9997 
+VmPeak:	  970236 kB
+VmSize:	  879716 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   63396 kB
+VmRSS:	    9560 kB
+VmData:	  171268 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91112 kB
+VmPTE:	     238 kB
+VmPMD:	       0 kB
+VmSwap:	    7884 kB
+Threads:	12
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	magnifier_tsk
+State:	D (disk sleep)
+Tgid:	147
+Ngid:	0
+Pid:	147
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	278539
+nonvoluntary_ctxt_switches:	220
+Name:	Signal Catcher
+State:	S (sleeping)
+Tgid:	1456
+Ngid:	0
+Pid:	1481
+PPid:	224
+TracerPid:	0
+Uid:	10071	10071	10071	10071
+Gid:	10071	10071	10071	10071
+FDSize:	256
+Groups:	3001 3002 3003 9997 20071 50071 
+VmPeak:	  978268 kB
+VmSize:	  947416 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  110128 kB
+VmRSS:	   34092 kB
+VmData:	  213912 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   98308 kB
+VmPTE:	     342 kB
+VmPMD:	       0 kB
+VmSwap:	   11244 kB
+Threads:	41
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001000
+SigIgn:	0000000000000001
+SigCgt:	00000006400084fc
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1
+nonvoluntary_ctxt_switches:	3
+Name:	HeapTaskDaemon
+State:	S (sleeping)
+Tgid:	1456
+Ngid:	0
+Pid:	1485
+PPid:	224
+TracerPid:	0
+Uid:	10071	10071	10071	10071
+Gid:	10071	10071	10071	10071
+FDSize:	256
+Groups:	3001 3002 3003 9997 20071 50071 
+VmPeak:	  978268 kB
+VmSize:	  947416 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  110128 kB
+VmRSS:	   34092 kB
+VmData:	  213912 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   98308 kB
+VmPTE:	     342 kB
+VmPMD:	       0 kB
+VmSwap:	   11244 kB
+Threads:	41
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084fc
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	284
+nonvoluntary_ctxt_switches:	836
+Name:	game_mode_unmut
+State:	D (disk sleep)
+Tgid:	149
+Ngid:	0
+Pid:	149
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	417783
+nonvoluntary_ctxt_switches:	285
+Name:	ksoftirqd/1
+State:	S (sleeping)
+Tgid:	14
+Ngid:	0
+Pid:	14
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	2
+Cpus_allowed_list:	1
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	244490
+nonvoluntary_ctxt_switches:	207135
+Name:	kworker/u9:0
+State:	S (sleeping)
+Tgid:	150
+Ngid:	0
+Pid:	150
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	12
+nonvoluntary_ctxt_switches:	0
+Name:	OsdSync
+State:	S (sleeping)
+Tgid:	151
+Ngid:	0
+Pid:	151
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	OsdgRec
+State:	S (sleeping)
+Tgid:	152
+Ngid:	0
+Pid:	152
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	Thread-292
+State:	S (sleeping)
+Tgid:	1378
+Ngid:	0
+Pid:	1538
+PPid:	224
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	256
+Groups:	1000 1007 1023 1065 2001 3001 3002 3003 9997 9997 
+VmPeak:	 1050248 kB
+VmSize:	 1018956 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  130668 kB
+VmRSS:	   23640 kB
+VmData:	  230308 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	  129592 kB
+VmPTE:	     378 kB
+VmPMD:	       0 kB
+VmSwap:	   12540 kB
+Threads:	61
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	484
+nonvoluntary_ctxt_switches:	81
+Name:	AtvThread
+State:	S (sleeping)
+Tgid:	1378
+Ngid:	0
+Pid:	1542
+PPid:	224
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	256
+Groups:	1000 1007 1023 1065 2001 3001 3002 3003 9997 9997 
+VmPeak:	 1050248 kB
+VmSize:	 1018956 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  130668 kB
+VmRSS:	   23640 kB
+VmData:	  230308 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	  129592 kB
+VmPTE:	     378 kB
+VmPMD:	       0 kB
+VmSwap:	   12540 kB
+Threads:	61
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	14
+nonvoluntary_ctxt_switches:	8
+Name:	ipv6_addrconf
+State:	S (sleeping)
+Tgid:	154
+Ngid:	0
+Pid:	154
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	deferwq
+State:	S (sleeping)
+Tgid:	155
+Ngid:	0
+Pid:	155
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	TcpPairingServe
+State:	S (sleeping)
+Tgid:	1092
+Ngid:	0
+Pid:	1578
+PPid:	224
+TracerPid:	0
+Uid:	10015	10015	10015	10015
+Gid:	10015	10015	10015	10015
+FDSize:	256
+Groups:	1007 3001 3002 3003 9997 20015 50015 
+VmPeak:	  978256 kB
+VmSize:	  903852 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   84572 kB
+VmRSS:	   22136 kB
+VmData:	  188436 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   92536 kB
+VmPTE:	     284 kB
+VmPMD:	       0 kB
+VmSwap:	    9100 kB
+Threads:	26
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1
+nonvoluntary_ctxt_switches:	1
+Name:	Binder:1571_1
+State:	S (sleeping)
+Tgid:	1571
+Ngid:	0
+Pid:	1583
+PPid:	224
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	256
+Groups:	1000 1007 1023 1065 2001 3001 3002 3003 9997 9997 
+VmPeak:	  974320 kB
+VmSize:	  929316 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   99460 kB
+VmRSS:	   17060 kB
+VmData:	  205452 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   96084 kB
+VmPTE:	     300 kB
+VmPMD:	       0 kB
+VmSwap:	   17728 kB
+Threads:	25
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	7
+nonvoluntary_ctxt_switches:	1
+Name:	Binder:1571_3
+State:	S (sleeping)
+Tgid:	1571
+Ngid:	0
+Pid:	1595
+PPid:	224
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	256
+Groups:	1000 1007 1023 1065 2001 3001 3002 3003 9997 9997 
+VmPeak:	  974320 kB
+VmSize:	  929316 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   99460 kB
+VmRSS:	   17060 kB
+VmData:	  205452 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   96084 kB
+VmPTE:	     300 kB
+VmPMD:	       0 kB
+VmSwap:	   17728 kB
+Threads:	25
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	108
+nonvoluntary_ctxt_switches:	145
+Name:	ReferenceQueueD
+State:	S (sleeping)
+Tgid:	1589
+Ngid:	0
+Pid:	1606
+PPid:	224
+TracerPid:	0
+Uid:	10004	10004	10004	10004
+Gid:	10004	10004	10004	10004
+FDSize:	256
+Groups:	9997 20004 50004 
+VmPeak:	  971264 kB
+VmSize:	  887220 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   71016 kB
+VmRSS:	   22484 kB
+VmData:	  178592 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91112 kB
+VmPTE:	     262 kB
+VmPMD:	       0 kB
+VmSwap:	    7224 kB
+Threads:	17
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	64
+nonvoluntary_ctxt_switches:	127
+Name:	FinalizerDaemon
+State:	S (sleeping)
+Tgid:	1589
+Ngid:	0
+Pid:	1607
+PPid:	224
+TracerPid:	0
+Uid:	10004	10004	10004	10004
+Gid:	10004	10004	10004	10004
+FDSize:	256
+Groups:	9997 20004 50004 
+VmPeak:	  971264 kB
+VmSize:	  887220 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   71016 kB
+VmRSS:	   22484 kB
+VmData:	  178592 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91112 kB
+VmPTE:	     262 kB
+VmPMD:	       0 kB
+VmSwap:	    7224 kB
+Threads:	17
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	32
+nonvoluntary_ctxt_switches:	3
+Name:	Profile Saver
+State:	S (sleeping)
+Tgid:	1589
+Ngid:	0
+Pid:	1620
+PPid:	224
+TracerPid:	0
+Uid:	10004	10004	10004	10004
+Gid:	10004	10004	10004	10004
+FDSize:	256
+Groups:	9997 20004 50004 
+VmPeak:	  971264 kB
+VmSize:	  887220 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   71016 kB
+VmRSS:	   22484 kB
+VmData:	  178592 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91112 kB
+VmPTE:	     262 kB
+VmPMD:	       0 kB
+VmSwap:	    7224 kB
+Threads:	17
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	7
+nonvoluntary_ctxt_switches:	16
+Name:	Thread-5
+State:	S (sleeping)
+Tgid:	1571
+Ngid:	0
+Pid:	1697
+PPid:	224
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	256
+Groups:	1000 1007 1023 1065 2001 3001 3002 3003 9997 9997 
+VmPeak:	  974320 kB
+VmSize:	  929316 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   99460 kB
+VmRSS:	   17060 kB
+VmData:	  205452 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   96084 kB
+VmPTE:	     300 kB
+VmPMD:	       0 kB
+VmSwap:	   17728 kB
+Threads:	25
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	8
+Name:	kworker/1:0H
+State:	S (sleeping)
+Tgid:	16
+Ngid:	0
+Pid:	16
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	2
+Cpus_allowed_list:	1
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	6
+nonvoluntary_ctxt_switches:	1
+Name:	AtvThread
+State:	S (sleeping)
+Tgid:	1571
+Ngid:	0
+Pid:	1703
+PPid:	224
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	256
+Groups:	1000 1007 1023 1065 2001 3001 3002 3003 9997 9997 
+VmPeak:	  974320 kB
+VmSize:	  929316 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   99460 kB
+VmRSS:	   17060 kB
+VmData:	  205452 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   96084 kB
+VmPTE:	     300 kB
+VmPMD:	       0 kB
+VmSwap:	   17728 kB
+Threads:	25
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1
+nonvoluntary_ctxt_switches:	0
+Name:	Binder:223_3
+State:	S (sleeping)
+Tgid:	223
+Ngid:	0
+Pid:	1751
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	
+VmPeak:	   35048 kB
+VmSize:	   31880 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    5780 kB
+VmRSS:	    3288 kB
+VmData:	   21696 kB
+VmStk:	     136 kB
+VmExe:	     356 kB
+VmLib:	    5764 kB
+VmPTE:	      46 kB
+VmPMD:	       0 kB
+VmSwap:	     636 kB
+Threads:	18
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001000
+SigIgn:	0000000000001000
+SigCgt:	00000004400084f8
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	51
+nonvoluntary_ctxt_switches:	13
+Name:	Profile Saver
+State:	S (sleeping)
+Tgid:	1732
+Ngid:	0
+Pid:	1767
+PPid:	224
+TracerPid:	0
+Uid:	10065	10065	10065	10065
+Gid:	10065	10065	10065	10065
+FDSize:	256
+Groups:	1007 3003 9997 20065 50065 
+VmPeak:	 1100204 kB
+VmSize:	 1055472 kB
+VmLck:	      40 kB
+VmPin:	       0 kB
+VmHWM:	  104748 kB
+VmRSS:	   30252 kB
+VmData:	  231852 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   97320 kB
+VmPTE:	     336 kB
+VmPMD:	       0 kB
+VmSwap:	   17500 kB
+Threads:	39
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	28
+nonvoluntary_ctxt_switches:	51
+Name:	migration/2
+State:	S (sleeping)
+Tgid:	17
+Ngid:	0
+Pid:	17
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	4
+Cpus_allowed_list:	2
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	277
+nonvoluntary_ctxt_switches:	2
+Name:	FinalizerWatchd
+State:	S (sleeping)
+Tgid:	1813
+Ngid:	0
+Pid:	1830
+PPid:	224
+TracerPid:	0
+Uid:	10001	10001	10001	10001
+Gid:	10001	10001	10001	10001
+FDSize:	256
+Groups:	1005 1007 2001 3001 3002 3003 3006 3007 9997 20001 50001 
+VmPeak:	  976600 kB
+VmSize:	  888168 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   69784 kB
+VmRSS:	   19292 kB
+VmData:	  174952 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   91332 kB
+VmPTE:	     258 kB
+VmPMD:	       0 kB
+VmSwap:	    6576 kB
+Threads:	15
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	59
+nonvoluntary_ctxt_switches:	1
+Name:	jbd2/mmcblk0p7-
+State:	S (sleeping)
+Tgid:	186
+Ngid:	0
+Pid:	186
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	48
+nonvoluntary_ctxt_switches:	2
+Name:	ksoftirqd/2
+State:	S (sleeping)
+Tgid:	18
+Ngid:	0
+Pid:	18
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	4
+Cpus_allowed_list:	2
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	239897
+nonvoluntary_ctxt_switches:	200309
+Name:	Chrome_FileThre
+State:	S (sleeping)
+Tgid:	1378
+Ngid:	0
+Pid:	1963
+PPid:	224
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	256
+Groups:	1000 1007 1023 1065 2001 3001 3002 3003 9997 9997 
+VmPeak:	 1050248 kB
+VmSize:	 1018956 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  130668 kB
+VmRSS:	   23640 kB
+VmData:	  230308 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	  129592 kB
+VmPTE:	     378 kB
+VmPMD:	       0 kB
+VmSwap:	   12540 kB
+Threads:	61
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	9
+nonvoluntary_ctxt_switches:	6
+Name:	init
+State:	S (sleeping)
+Tgid:	1
+Ngid:	0
+Pid:	1
+PPid:	0
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	3009 
+VmPeak:	   14188 kB
+VmSize:	   13680 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2932 kB
+VmRSS:	    1808 kB
+VmData:	    2652 kB
+VmStk:	     136 kB
+VmExe:	    1372 kB
+VmLib:	       0 kB
+VmPTE:	      20 kB
+VmPMD:	       0 kB
+VmSwap:	     644 kB
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	0000000000010000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1055
+nonvoluntary_ctxt_switches:	652
+Name:	kworker/2:0H
+State:	S (sleeping)
+Tgid:	20
+Ngid:	0
+Pid:	20
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	4
+Cpus_allowed_list:	2
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	7
+nonvoluntary_ctxt_switches:	1
+Name:	AtvThread
+State:	S (sleeping)
+Tgid:	2116
+Ngid:	0
+Pid:	2178
+PPid:	224
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	256
+Groups:	1000 1007 1023 1065 2001 3001 3002 3003 9997 9997 
+VmPeak:	  975360 kB
+VmSize:	  900660 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   93644 kB
+VmRSS:	   23748 kB
+VmData:	  180384 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   97256 kB
+VmPTE:	     282 kB
+VmPMD:	       0 kB
+VmSwap:	    6936 kB
+Threads:	20
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1
+nonvoluntary_ctxt_switches:	5
+Name:	migration/3
+State:	S (sleeping)
+Tgid:	21
+Ngid:	0
+Pid:	21
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	8
+Cpus_allowed_list:	3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	230
+nonvoluntary_ctxt_switches:	2
+Name:	ksoftirqd/3
+State:	S (sleeping)
+Tgid:	22
+Ngid:	0
+Pid:	22
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	8
+Cpus_allowed_list:	3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	240238
+nonvoluntary_ctxt_switches:	193735
+Name:	configstore@1.1
+State:	S (sleeping)
+Tgid:	232
+Ngid:	0
+Pid:	232
+PPid:	1
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	32
+Groups:	
+VmPeak:	    9752 kB
+VmSize:	    9752 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    3404 kB
+VmRSS:	    1136 kB
+VmData:	    3916 kB
+VmStk:	     136 kB
+VmExe:	      20 kB
+VmLib:	    3124 kB
+VmPTE:	      18 kB
+VmPMD:	       0 kB
+VmSwap:	     680 kB
+Threads:	3
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	00000004400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	17
+nonvoluntary_ctxt_switches:	13
+Name:	drm@1.0-service
+State:	S (sleeping)
+Tgid:	233
+Ngid:	0
+Pid:	233
+PPid:	1
+TracerPid:	0
+Uid:	1013	1013	1013	1013
+Gid:	1031	1031	1031	1031
+FDSize:	32
+Groups:	1026 
+VmPeak:	   15308 kB
+VmSize:	   15308 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    5668 kB
+VmRSS:	    1636 kB
+VmData:	    4412 kB
+VmStk:	     136 kB
+VmExe:	      12 kB
+VmLib:	    6960 kB
+VmPTE:	      26 kB
+VmPMD:	       0 kB
+VmSwap:	     740 kB
+Threads:	3
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	00000004400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	169
+nonvoluntary_ctxt_switches:	99
+Name:	drm@1.1-service
+State:	S (sleeping)
+Tgid:	235
+Ngid:	0
+Pid:	235
+PPid:	1
+TracerPid:	0
+Uid:	1013	1013	1013	1013
+Gid:	1013	1013	1013	1013
+FDSize:	32
+Groups:	1026 1031 
+VmPeak:	   21132 kB
+VmSize:	   21112 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    5992 kB
+VmRSS:	    3120 kB
+VmData:	   10048 kB
+VmStk:	     136 kB
+VmExe:	      16 kB
+VmLib:	    6480 kB
+VmPTE:	      32 kB
+VmPMD:	       0 kB
+VmSwap:	    1016 kB
+Threads:	6
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	00000004400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	107
+nonvoluntary_ctxt_switches:	67
+Name:	gatekeeper@1.0-
+State:	S (sleeping)
+Tgid:	236
+Ngid:	0
+Pid:	236
+PPid:	1
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	32
+Groups:	
+VmPeak:	    8548 kB
+VmSize:	    7920 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    3700 kB
+VmRSS:	    1116 kB
+VmData:	    1296 kB
+VmStk:	     136 kB
+VmExe:	      12 kB
+VmLib:	    3760 kB
+VmPTE:	      16 kB
+VmPMD:	       0 kB
+VmSwap:	     572 kB
+Threads:	1
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	00000004400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	18
+nonvoluntary_ctxt_switches:	13
+Name:	kworker/3:0H
+State:	S (sleeping)
+Tgid:	24
+Ngid:	0
+Pid:	24
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	8
+Cpus_allowed_list:	3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	6
+nonvoluntary_ctxt_switches:	1
+Name:	kdevtmpfs
+State:	S (sleeping)
+Tgid:	25
+Ngid:	0
+Pid:	25
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	271
+nonvoluntary_ctxt_switches:	1
+Name:	thermalserviced
+State:	S (sleeping)
+Tgid:	261
+Ngid:	0
+Pid:	261
+PPid:	1
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1000	1000	1000	1000
+FDSize:	32
+Groups:	
+VmPeak:	    9688 kB
+VmSize:	    9688 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    4188 kB
+VmRSS:	    2024 kB
+VmData:	    1668 kB
+VmStk:	     136 kB
+VmExe:	      24 kB
+VmLib:	    4204 kB
+VmPTE:	      22 kB
+VmPMD:	       0 kB
+VmSwap:	     660 kB
+Threads:	1
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	00000004400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	12
+nonvoluntary_ctxt_switches:	11
+Name:	writeback
+State:	S (sleeping)
+Tgid:	27
+Ngid:	0
+Pid:	27
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	Binder:2820_1
+State:	S (sleeping)
+Tgid:	2820
+Ngid:	0
+Pid:	2831
+PPid:	224
+TracerPid:	0
+Uid:	10061	10061	10061	10061
+Gid:	10061	10061	10061	10061
+FDSize:	256
+Groups:	3002 3003 9997 20061 50061 
+VmPeak:	 1179452 kB
+VmSize:	 1171308 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  164996 kB
+VmRSS:	   85360 kB
+VmData:	  373396 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	  127464 kB
+VmPTE:	     538 kB
+VmPMD:	       0 kB
+VmSwap:	   36776 kB
+Threads:	65
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000301a00
+SigCgt:	000000064180c4ff
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	11
+nonvoluntary_ctxt_switches:	0
+Name:	Binder:247_2
+State:	S (sleeping)
+Tgid:	247
+Ngid:	0
+Pid:	287
+PPid:	1
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1005	1005	1005	1005
+FDSize:	256
+Groups:	1000 1013 1023 1026 1055 1056 1057 3003 
+VmPeak:	  277180 kB
+VmSize:	  276108 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   11636 kB
+VmRSS:	    1496 kB
+VmData:	   20748 kB
+VmStk:	     136 kB
+VmExe:	      12 kB
+VmLib:	   15948 kB
+VmPTE:	     230 kB
+VmPMD:	       0 kB
+VmSwap:	    1920 kB
+Threads:	16
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	00000004400094f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	11
+nonvoluntary_ctxt_switches:	1
+Name:	crypto
+State:	S (sleeping)
+Tgid:	28
+Ngid:	0
+Pid:	28
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	bioset
+State:	S (sleeping)
+Tgid:	29
+Ngid:	0
+Pid:	29
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	kthreadd
+State:	S (sleeping)
+Tgid:	2
+Ngid:	0
+Pid:	2
+PPid:	0
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	254
+nonvoluntary_ctxt_switches:	1
+Name:	kblockd
+State:	S (sleeping)
+Tgid:	30
+Ngid:	0
+Pid:	30
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	rtice
+State:	S (sleeping)
+Tgid:	31
+Ngid:	0
+Pid:	31
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	cfg80211
+State:	S (sleeping)
+Tgid:	33
+Ngid:	0
+Pid:	33
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	RPC_thread_V2
+State:	S (sleeping)
+Tgid:	228
+Ngid:	0
+Pid:	345
+PPid:	1
+TracerPid:	0
+Uid:	1041	1041	1041	1041
+Gid:	1005	1005	1005	1005
+FDSize:	256
+Groups:	1006 1013 1026 1031 3001 3002 3003 3007 
+VmPeak:	   53032 kB
+VmSize:	   53032 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   13716 kB
+VmRSS:	    1100 kB
+VmData:	   26692 kB
+VmStk:	     136 kB
+VmExe:	      16 kB
+VmLib:	   16728 kB
+VmPTE:	      82 kB
+VmPMD:	       0 kB
+VmSwap:	    2460 kB
+Threads:	22
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000200
+SigIgn:	0000000000000000
+SigCgt:	0000000440008cf8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1
+nonvoluntary_ctxt_switches:	0
+Name:	tmmgr
+State:	S (sleeping)
+Tgid:	355
+Ngid:	0
+Pid:	355
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+VmPeak:	  832264 kB
+VmSize:	  832264 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    9216 kB
+VmRSS:	    3800 kB
+VmData:	  817672 kB
+VmStk:	     136 kB
+VmExe:	    1160 kB
+VmLib:	   10068 kB
+VmPTE:	      58 kB
+VmPMD:	       0 kB
+VmSwap:	    2152 kB
+Threads:	21
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffe7fc1feff
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	320
+nonvoluntary_ctxt_switches:	96
+Name:	irq/35-cmdreq
+State:	S (sleeping)
+Tgid:	37
+Ngid:	0
+Pid:	37
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	kthreadd
+State:	D (disk sleep)
+Tgid:	3
+Ngid:	0
+Pid:	3
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	76017
+nonvoluntary_ctxt_switches:	4
+Name:	tmmgr
+State:	S (sleeping)
+Tgid:	355
+Ngid:	0
+Pid:	414
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+VmPeak:	  832264 kB
+VmSize:	  832264 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    9216 kB
+VmRSS:	    3800 kB
+VmData:	  817672 kB
+VmStk:	     136 kB
+VmExe:	    1160 kB
+VmLib:	   10068 kB
+VmPTE:	      58 kB
+VmPMD:	       0 kB
+VmSwap:	    2152 kB
+Threads:	21
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffe7fc1feff
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	19
+nonvoluntary_ctxt_switches:	4
+Name:	sitatvservice
+State:	S (sleeping)
+Tgid:	293
+Ngid:	0
+Pid:	480
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	1000 1005 1010 1023 3009 
+VmPeak:	  226692 kB
+VmSize:	  226164 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   61508 kB
+VmRSS:	    3684 kB
+VmData:	  160820 kB
+VmStk:	     136 kB
+VmExe:	   18672 kB
+VmLib:	   26528 kB
+VmPTE:	     258 kB
+VmPMD:	       0 kB
+VmSwap:	   33340 kB
+Threads:	147
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	0000000440008cf8
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	5
+nonvoluntary_ctxt_switches:	0
+Name:	kthreadd
+State:	D (disk sleep)
+Tgid:	4
+Ngid:	0
+Pid:	4
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	8280
+nonvoluntary_ctxt_switches:	4
+Name:	ksoftirqd/0
+State:	S (sleeping)
+Tgid:	5
+Ngid:	0
+Pid:	5
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	1
+Cpus_allowed_list:	0
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	244979
+nonvoluntary_ctxt_switches:	209015
+Name:	Binder:260_4
+State:	S (sleeping)
+Tgid:	260
+Ngid:	0
+Pid:	618
+PPid:	1
+TracerPid:	0
+Uid:	1000	1000	1000	1000
+Gid:	1003	1003	1003	1003
+FDSize:	256
+Groups:	1026 3009 
+VmPeak:	   86928 kB
+VmSize:	   79728 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   12512 kB
+VmRSS:	    5524 kB
+VmData:	   19636 kB
+VmStk:	     136 kB
+VmExe:	      28 kB
+VmLib:	   11292 kB
+VmPTE:	      98 kB
+VmPMD:	       0 kB
+VmSwap:	    2288 kB
+Threads:	14
+SigQ:	6/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	00000004400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000800000
+CapEff:	0000000000800000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2442
+nonvoluntary_ctxt_switches:	1094
+Name:	kswapd0
+State:	S (sleeping)
+Tgid:	64
+Ngid:	0
+Pid:	64
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	15146
+nonvoluntary_ctxt_switches:	102639
+Name:	sitatvservice
+State:	S (sleeping)
+Tgid:	293
+Ngid:	0
+Pid:	653
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	1000 1005 1010 1023 3009 
+VmPeak:	  226692 kB
+VmSize:	  226164 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   61508 kB
+VmRSS:	    3684 kB
+VmData:	  160820 kB
+VmStk:	     136 kB
+VmExe:	   18672 kB
+VmLib:	   26528 kB
+VmPTE:	     258 kB
+VmPMD:	       0 kB
+VmSwap:	   33340 kB
+Threads:	147
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	0000000440008cf8
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1
+nonvoluntary_ctxt_switches:	0
+Name:	sitatvservice
+State:	S (sleeping)
+Tgid:	293
+Ngid:	0
+Pid:	654
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	1000 1005 1010 1023 3009 
+VmPeak:	  226692 kB
+VmSize:	  226164 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   61508 kB
+VmRSS:	    3684 kB
+VmData:	  160820 kB
+VmStk:	     136 kB
+VmExe:	   18672 kB
+VmLib:	   26528 kB
+VmPTE:	     258 kB
+VmPMD:	       0 kB
+VmSwap:	   33340 kB
+Threads:	147
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	0000000440008cf8
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1
+nonvoluntary_ctxt_switches:	0
+Name:	sitatvservice
+State:	S (sleeping)
+Tgid:	293
+Ngid:	0
+Pid:	656
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	1000 1005 1010 1023 3009 
+VmPeak:	  226692 kB
+VmSize:	  226164 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   61508 kB
+VmRSS:	    3684 kB
+VmData:	  160820 kB
+VmStk:	     136 kB
+VmExe:	   18672 kB
+VmLib:	   26528 kB
+VmPTE:	     258 kB
+VmPMD:	       0 kB
+VmSwap:	   33340 kB
+Threads:	147
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	0000000440008cf8
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1
+nonvoluntary_ctxt_switches:	0
+Name:	vmstat
+State:	S (sleeping)
+Tgid:	65
+Ngid:	0
+Pid:	65
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	1
+Name:	TvSourceCtrlLoo
+State:	S (sleeping)
+Tgid:	293
+Ngid:	0
+Pid:	661
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	1000 1005 1010 1023 3009 
+VmPeak:	  226692 kB
+VmSize:	  226164 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   61508 kB
+VmRSS:	    3684 kB
+VmData:	  160820 kB
+VmStk:	     136 kB
+VmExe:	   18672 kB
+VmLib:	   26528 kB
+VmPTE:	     258 kB
+VmPMD:	       0 kB
+VmSwap:	   33340 kB
+Threads:	147
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	0000000440008cf8
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1
+nonvoluntary_ctxt_switches:	0
+Name:	fsnotify_mark
+State:	S (sleeping)
+Tgid:	66
+Ngid:	0
+Pid:	66
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	9
+nonvoluntary_ctxt_switches:	0
+Name:	tdal_dmx
+State:	S (sleeping)
+Tgid:	293
+Ngid:	0
+Pid:	679
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	1000 1005 1010 1023 3009 
+VmPeak:	  226692 kB
+VmSize:	  226164 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   61508 kB
+VmRSS:	    3684 kB
+VmData:	  160820 kB
+VmStk:	     136 kB
+VmExe:	   18672 kB
+VmLib:	   26528 kB
+VmPTE:	     258 kB
+VmPMD:	       0 kB
+VmSwap:	   33340 kB
+Threads:	147
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	0000000440008cf8
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	3
+nonvoluntary_ctxt_switches:	0
+Name:	cifsiod
+State:	S (sleeping)
+Tgid:	67
+Ngid:	0
+Pid:	67
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	UFS_CORE_TASK
+State:	S (sleeping)
+Tgid:	293
+Ngid:	0
+Pid:	682
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	1000 1005 1010 1023 3009 
+VmPeak:	  226692 kB
+VmSize:	  226164 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   61508 kB
+VmRSS:	    3684 kB
+VmData:	  160820 kB
+VmStk:	     136 kB
+VmExe:	   18672 kB
+VmLib:	   26528 kB
+VmPTE:	     258 kB
+VmPMD:	       0 kB
+VmSwap:	   33340 kB
+Threads:	147
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	0000000440008cf8
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2
+nonvoluntary_ctxt_switches:	0
+Name:	factory_remote
+State:	S (sleeping)
+Tgid:	293
+Ngid:	0
+Pid:	738
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	1000 1005 1010 1023 3009 
+VmPeak:	  226692 kB
+VmSize:	  226164 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   61508 kB
+VmRSS:	    3684 kB
+VmData:	  160820 kB
+VmStk:	     136 kB
+VmExe:	   18672 kB
+VmLib:	   26528 kB
+VmPTE:	     258 kB
+VmPMD:	       0 kB
+VmSwap:	   33340 kB
+Threads:	147
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	0000000440008cf8
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	107
+nonvoluntary_ctxt_switches:	12
+Name:	tmmgr
+State:	S (sleeping)
+Tgid:	355
+Ngid:	0
+Pid:	740
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+VmPeak:	  832264 kB
+VmSize:	  832264 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    9216 kB
+VmRSS:	    3800 kB
+VmData:	  817672 kB
+VmStk:	     136 kB
+VmExe:	    1160 kB
+VmLib:	   10068 kB
+VmPTE:	      58 kB
+VmPMD:	       0 kB
+VmSwap:	    2152 kB
+Threads:	21
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffe7fc1feff
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	16683
+nonvoluntary_ctxt_switches:	42
+Name:	Primes-1
+State:	S (sleeping)
+Tgid:	7631
+Ngid:	0
+Pid:	7657
+PPid:	224
+TracerPid:	0
+Uid:	10054	10054	10054	10054
+Gid:	10054	10054	10054	10054
+FDSize:	256
+Groups:	3003 9997 20054 50054 
+VmPeak:	 1042532 kB
+VmSize:	 1040040 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  104916 kB
+VmRSS:	   43608 kB
+VmData:	  207180 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	  100280 kB
+VmPTE:	     338 kB
+VmPMD:	       0 kB
+VmSwap:	    5156 kB
+Threads:	40
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	44
+nonvoluntary_ctxt_switches:	44
+Name:	network-1
+State:	S (sleeping)
+Tgid:	7631
+Ngid:	0
+Pid:	7672
+PPid:	224
+TracerPid:	0
+Uid:	10054	10054	10054	10054
+Gid:	10054	10054	10054	10054
+FDSize:	256
+Groups:	3003 9997 20054 50054 
+VmPeak:	 1042532 kB
+VmSize:	 1040040 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  104916 kB
+VmRSS:	   43608 kB
+VmData:	  207180 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	  100280 kB
+VmPTE:	     338 kB
+VmPMD:	       0 kB
+VmSwap:	    5156 kB
+Threads:	40
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	12
+nonvoluntary_ctxt_switches:	2
+Name:	kworker/0:0H
+State:	S (sleeping)
+Tgid:	7
+Ngid:	0
+Pid:	7
+PPid:	2
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+Threads:	1
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	ffffffffffffffff
+SigCgt:	0000000000000000
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	1
+Cpus_allowed_list:	0
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	5
+nonvoluntary_ctxt_switches:	1

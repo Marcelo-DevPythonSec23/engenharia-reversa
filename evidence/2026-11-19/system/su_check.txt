@@ -1,0 +1,5 @@
+# capturado_em: 2026-11-19T02:17:24-03:00
+# comando: adb shell which su
+--- INICIO ---
+exit=1
+--- FIM ---

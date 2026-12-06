@@ -1,0 +1,20 @@
+# capturado_em: 2026-11-19T02:16:54-03:00
+# comando: adb shell ls -la /dev/block/platform/18010800.emmc/by-name/
+--- INICIO ---
+total 0
+drwxr-xr-x 2 root root 300 2017-12-31 22:01 .
+drwxr-xr-x 3 root root 400 2017-12-31 22:01 ..
+lrwxrwxrwx 1 root root  20 2017-12-31 22:01 cache -> /dev/block/mmcblk0p6
+lrwxrwxrwx 1 root root  21 2017-12-31 22:01 data -> /dev/block/mmcblk0p13
+lrwxrwxrwx 1 root root  20 2017-12-31 22:01 frp -> /dev/block/mmcblk0p1
+lrwxrwxrwx 1 root root  20 2017-12-31 22:01 impdata -> /dev/block/mmcblk0p5
+lrwxrwxrwx 1 root root  20 2017-12-31 22:01 misc -> /dev/block/mmcblk0p2
+lrwxrwxrwx 1 root root  20 2017-12-31 22:01 optee_armtz -> /dev/block/mmcblk0p4
+lrwxrwxrwx 1 root root  20 2017-12-31 22:01 persist -> /dev/block/mmcblk0p8
+lrwxrwxrwx 1 root root  20 2017-12-31 22:01 res -> /dev/block/mmcblk0p3
+lrwxrwxrwx 1 root root  20 2017-12-31 22:01 rtdata -> /dev/block/mmcblk0p9
+lrwxrwxrwx 1 root root  21 2017-12-31 22:01 system -> /dev/block/mmcblk0p12
+lrwxrwxrwx 1 root root  21 2017-12-31 22:01 tclconfig -> /dev/block/mmcblk0p10
+lrwxrwxrwx 1 root root  20 2017-12-31 22:01 userdata -> /dev/block/mmcblk0p7
+lrwxrwxrwx 1 root root  21 2017-12-31 22:01 vendor -> /dev/block/mmcblk0p11
+--- FIM (exit=0) ---

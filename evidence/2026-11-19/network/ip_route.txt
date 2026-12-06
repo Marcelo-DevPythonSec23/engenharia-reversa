@@ -1,0 +1,5 @@
+# capturado_em: 2026-11-19T02:16:54-03:00
+# comando: adb shell ip route
+--- INICIO ---
+192.168.1.0/24 dev wlan0 proto kernel scope link src 192.168.1.17 
+--- FIM (exit=0) ---

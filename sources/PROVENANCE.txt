@@ -1,0 +1,3 @@
+origem: https://codeload.github.com/TCLOpenSource/rtk2841/tar.gz/refs/heads/master
+repositorio: https://github.com/TCLOpenSource/rtk2841 (TCL OpenSource, fonte oficial)
+obtido_em: 2026-12-04

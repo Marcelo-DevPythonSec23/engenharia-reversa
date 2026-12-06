@@ -1,0 +1,43 @@
+Name:	tmmgr
+State:	S (sleeping)
+Tgid:	355
+Ngid:	0
+Pid:	355
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	32
+Groups:	
+VmPeak:	  832264 kB
+VmSize:	  832264 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    9216 kB
+VmRSS:	    3800 kB
+VmData:	  817672 kB
+VmStk:	     136 kB
+VmExe:	    1160 kB
+VmLib:	   10068 kB
+VmPTE:	      58 kB
+VmPMD:	       0 kB
+VmSwap:	    2152 kB
+Threads:	21
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffe7fc1feff
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	320
+nonvoluntary_ctxt_switches:	96

@@ -1,0 +1,336 @@
+# capturado_em: 2026-11-19T02:16:54-03:00
+# comando: adb shell netstat
+--- INICIO ---
+Active Internet connections (w/o servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State      
+tcp        0      0 192.168.1.17:46120      62.255.158.34.bc.:https ESTABLISHED
+tcp6       0      0 ::ffff:192.168.1.1:8009 ::ffff:192.168.1.:50514 ESTABLISHED
+tcp6       0      0 2804:868:d061:f54:35074 2001:4860:4826:780:http ESTABLISHED
+tcp6       0      0 ::ffff:192.168.1.1:5555 ::ffff:192.168.1.:41036 ESTABLISHED
+tcp6       0      0 2804:868:d061:f54:59392 2600:1f18:631e:2f:https ESTABLISHED
+tcp6      32      0 2804:868:d061:f54:60122 ftl.netflix.com:https   CLOSE_WAIT 
+tcp6       0      0 2804:868:d061:f54:48404 2001:4860:4842:40:https ESTABLISHED
+tcp6     130      0 2804:868:d061:f54:50314 2001:4860:4847:40:https CLOSE_WAIT 
+tcp6     130      0 2804:868:d061:f54:37892 2800:3f0:4001:839:https CLOSE_WAIT 
+tcp6       0      0 ::ffff:192.168.1.1:8008 ::ffff:192.168.1.:48068 ESTABLISHED
+tcp6       0      0 2804:868:d061:f54:52036 2800:3f0:4003:c03::5228 ESTABLISHED
+udp        0      0 192.168.1.17:59173      dns.google:domain       ESTABLISHED
+udp     1792      0 192.168.1.17:bootpc     192.168.1.1:bootps      ESTABLISHED
+udp        0      0 192.168.1.17:33642      143-255-225-200.:domain ESTABLISHED
+udp6       0      0 2804:868:d061:f54:53853 2800:3f0:4001:845:https ESTABLISHED
+Active UNIX domain sockets (w/o servers)
+Proto RefCnt Flags	 Type	    State	    I-Node Path
+unix  2      [ ]         DGRAM                       14116 /data/vendor/wifi/wpa/sockets/wlan0
+unix  4      [ ]         DGRAM                       10328 /dev/socket/statsdw
+unix  2      [ ]         DGRAM                       14104 /data/vendor/wifi/wpa/sockets/p2p0
+unix  103    [ ]         DGRAM                         458 /dev/socket/logdw
+unix  2      [ ]         DGRAM                       14033 /dev/socket/wpa_wlan0
+unix  3      [ ]         STREAM     CONNECTED        15619 
+unix  3      [ ]         SEQPACKET  CONNECTED        15580 
+unix  2      [ ]         DGRAM                       15295 
+unix  2      [ ]         DGRAM                        2825 
+unix  3      [ ]         SEQPACKET  CONNECTED        45873 
+unix  2      [ ]         SEQPACKET  CONNECTED        54201 
+unix  3      [ ]         STREAM     CONNECTED        21409 
+unix  2      [ ]         DGRAM                       16900 
+unix  2      [ ]         DGRAM                       37613 
+unix  2      [ ]         DGRAM                       15254 
+unix  2      [ ]         DGRAM                       13128 
+unix  2      [ ]         DGRAM                       23444 
+unix  3      [ ]         SEQPACKET  CONNECTED        69586 
+unix  2      [ ]         DGRAM                       12052 
+unix  2      [ ]         DGRAM                        2712 
+unix  2      [ ]         DGRAM                       10721 
+unix  3      [ ]         SEQPACKET  CONNECTED        74306 
+unix  2      [ ]         DGRAM                       21254 
+unix  3      [ ]         STREAM     CONNECTED        23518 
+unix  2      [ ]         DGRAM                       78934 
+unix  2      [ ]         DGRAM                        2681 
+unix  2      [ ]         DGRAM                       22445 
+unix  2      [ ]         DGRAM                       11651 
+unix  3      [ ]         SEQPACKET  CONNECTED        47740 
+unix  3      [ ]         STREAM     CONNECTED        15626 
+unix  3      [ ]         STREAM     CONNECTED        10481 
+unix  3      [ ]         STREAM     CONNECTED        24823 
+unix  2      [ ]         DGRAM                         967 
+unix  3      [ ]         STREAM     CONNECTED        13528 
+unix  3      [ ]         SEQPACKET  CONNECTED        22614 
+unix  2      [ ]         DGRAM                       11668 
+unix  3      [ ]         SEQPACKET  CONNECTED        60538 
+unix  3      [ ]         STREAM     CONNECTED        24822 
+unix  3      [ ]         SEQPACKET  CONNECTED        15416 
+unix  3      [ ]         SEQPACKET  CONNECTED        21353 
+unix  3      [ ]         STREAM     CONNECTED        23515 
+unix  2      [ ]         STREAM     CONNECTED        22154 
+unix  3      [ ]         STREAM     CONNECTED        22034 
+unix  2      [ ]         DGRAM                       11767 
+unix  2      [ ]         DGRAM                        9548 
+unix  3      [ ]         STREAM     CONNECTED         8429 
+unix  3      [ ]         SEQPACKET  CONNECTED        45876 
+unix  3      [ ]         STREAM     CONNECTED        21169 
+unix  3      [ ]         STREAM     CONNECTED        24938 
+unix  3      [ ]         SEQPACKET  CONNECTED        15008 
+unix  3      [ ]         SEQPACKET  CONNECTED        13244 
+unix  3      [ ]         SEQPACKET  CONNECTED        15407 
+unix  3      [ ]         SEQPACKET  CONNECTED        13186 
+unix  2      [ ]         DGRAM                       28666 
+unix  3      [ ]         STREAM     CONNECTED         8609 @/data/misc/bluedroid/.voice_data
+unix  2      [ ]         DGRAM                       68825 
+unix  2      [ ]         DGRAM                         670 
+unix  3      [ ]         SEQPACKET  CONNECTED         1199 
+unix  2      [ ]         SEQPACKET  CONNECTED        54199 
+unix  3      [ ]         STREAM     CONNECTED        35208 
+unix  3      [ ]         SEQPACKET  CONNECTED        15411 
+unix  3      [ ]         STREAM     CONNECTED        15656 /dev/socket/adbd
+unix  2      [ ]         DGRAM                        7777 
+unix  3      [ ]         SEQPACKET  CONNECTED        11136 
+unix  3      [ ]         STREAM     CONNECTED        76412 
+unix  3      [ ]         STREAM     CONNECTED        35265 
+unix  3      [ ]         SEQPACKET  CONNECTED        13247 
+unix  3      [ ]         SEQPACKET  CONNECTED        23885 
+unix  2      [ ]         DGRAM                       69703 
+unix  2      [ ]         DGRAM                       21203 
+unix  3      [ ]         SEQPACKET  CONNECTED        48765 
+unix  3      [ ]         SEQPACKET  CONNECTED        69587 
+unix  3      [ ]         SEQPACKET  CONNECTED        71129 
+unix  2      [ ]         DGRAM                       11733 
+unix  3      [ ]         STREAM     CONNECTED        35292 
+unix  3      [ ]         SEQPACKET  CONNECTED        29320 
+unix  2      [ ]         DGRAM                       29332 
+unix  3      [ ]         SEQPACKET  CONNECTED        21354 
+unix  3      [ ]         SEQPACKET  CONNECTED        45875 
+unix  2      [ ]         DGRAM                       71139 
+unix  3      [ ]         STREAM     CONNECTED        22145 
+unix  3      [ ]         SEQPACKET  CONNECTED        69582 
+unix  3      [ ]         STREAM     CONNECTED        24832 
+unix  3      [ ]         SEQPACKET  CONNECTED        15417 
+unix  2      [ ]         DGRAM                       11687 
+unix  2      [ ]         DGRAM                        1913 
+unix  2      [ ]         DGRAM                       17017 
+unix  2      [ ]         DGRAM                        1377 
+unix  3      [ ]         STREAM     CONNECTED        23519 
+unix  2      [ ]         DGRAM                        2719 
+unix  2      [ ]         DGRAM                       21424 
+unix  3      [ ]         SEQPACKET  CONNECTED        14124 
+unix  2      [ ]         DGRAM                       67853 
+unix  2      [ ]         DGRAM                       33198 
+unix  2      [ ]         DGRAM                       10645 
+unix  3      [ ]         STREAM     CONNECTED        76413 
+unix  3      [ ]         SEQPACKET  CONNECTED        16474 
+unix  3      [ ]         SEQPACKET  CONNECTED        15394 /dev/socket/lmkd
+unix  2      [ ]         DGRAM                       10477 
+unix  2      [ ]         DGRAM                        8624 
+unix  3      [ ]         SEQPACKET  CONNECTED        47742 
+unix  3      [ ]         SEQPACKET  CONNECTED         8342 
+unix  3      [ ]         STREAM     CONNECTED        35293 
+unix  3      [ ]         SEQPACKET  CONNECTED        13522 
+unix  2      [ ]         STREAM                      46825 
+unix  2      [ ]         DGRAM                       21298 
+unix  2      [ ]         DGRAM                        1353 
+unix  2      [ ]         DGRAM                       73583 
+unix  3      [ ]         SEQPACKET  CONNECTED        71128 
+unix  2      [ ]         DGRAM                       44401 
+unix  3      [ ]         STREAM     CONNECTED        22502 
+unix  2      [ ]         DGRAM                       73561 
+unix  3      [ ]         STREAM     CONNECTED        34109 
+unix  2      [ ]         DGRAM                       13976 
+unix  3      [ ]         STREAM     CONNECTED        11662 
+unix  3      [ ]         STREAM     CONNECTED        15620 
+unix  3      [ ]         SEQPACKET  CONNECTED        12114 
+unix  2      [ ]         DGRAM                         760 
+unix  2      [ ]         DGRAM                        2827 
+unix  3      [ ]         STREAM     CONNECTED        76410 
+unix  3      [ ]         SEQPACKET  CONNECTED        15009 
+unix  3      [ ]         SEQPACKET  CONNECTED        23934 
+unix  2      [ ]         DGRAM                       16910 
+unix  2      [ ]         DGRAM                       48630 
+unix  3      [ ]         STREAM     CONNECTED        22033 
+unix  3      [ ]         SEQPACKET  CONNECTED        24614 
+unix  3      [ ]         SEQPACKET  CONNECTED        15408 
+unix  2      [ ]         DGRAM                       69811 
+unix  3      [ ]         SEQPACKET  CONNECTED        47669 
+unix  2      [ ]         DGRAM                       22089 
+unix  2      [ ]         DGRAM                       69419 
+unix  3      [ ]         STREAM     CONNECTED        24828 
+unix  3      [ ]         SEQPACKET  CONNECTED        13521 
+unix  2      [ ]         DGRAM                         712 
+unix  2      [ ]         STREAM                      11220 
+unix  3      [ ]         STREAM     CONNECTED         8608 
+unix  2      [ ]         DGRAM                       66447 
+unix  3      [ ]         STREAM     CONNECTED        21168 
+unix  3      [ ]         STREAM     CONNECTED        78932 
+unix  3      [ ]         STREAM     CONNECTED        24939 
+unix  3      [ ]         STREAM     CONNECTED        22503 
+unix  2      [ ]         DGRAM                       13607 
+unix  3      [ ]         SEQPACKET  CONNECTED        15412 
+unix  3      [ ]         STREAM     CONNECTED        21170 
+unix  2      [ ]         DGRAM                       14867 
+unix  2      [ ]         DGRAM                       69399 
+unix  3      [ ]         STREAM     CONNECTED        23530 
+unix  3      [ ]         SEQPACKET  CONNECTED        48764 
+unix  3      [ ]         STREAM     CONNECTED        33428 
+unix  3      [ ]         SEQPACKET  CONNECTED        23886 
+unix  2      [ ]         DGRAM                        2464 
+unix  3      [ ]         SEQPACKET  CONNECTED        16558 
+unix  3      [ ]         SEQPACKET  CONNECTED        15041 
+unix  2      [ ]         DGRAM                       73565 
+unix  3      [ ]         SEQPACKET  CONNECTED        29322 
+unix  2      [ ]         DGRAM                       15078 
+unix  2      [ ]         DGRAM                       13290 
+unix  3      [ ]         STREAM     CONNECTED        32629 
+unix  3      [ ]         STREAM     CONNECTED        15663 
+unix  3      [ ]         STREAM     CONNECTED          214 
+unix  2      [ ]         DGRAM                       11731 
+unix  3      [ ]         STREAM     CONNECTED        23806 /dev/socket/mdnsd
+unix  2      [ ]         DGRAM                        9438 
+unix  3      [ ]         SEQPACKET  CONNECTED        68481 
+unix  3      [ ]         STREAM     CONNECTED        13546 /dev/socket/mdns
+unix  3      [ ]         STREAM     CONNECTED        35203 
+unix  3      [ ]         SEQPACKET  CONNECTED        21355 
+unix  3      [ ]         SEQPACKET  CONNECTED        16475 
+unix  3      [ ]         SEQPACKET  CONNECTED        74305 
+unix  2      [ ]         DGRAM                       11707 
+unix  3      [ ]         STREAM     CONNECTED        24829 
+unix  2      [ ]         DGRAM                       14039 
+unix  2      [ ]         DGRAM                       15600 
+unix  3      [ ]         STREAM     CONNECTED        11006 /dev/socket/mdnsd
+unix  3      [ ]         SEQPACKET  CONNECTED        69584 
+unix  2      [ ]         DGRAM                        2773 
+unix  2      [ ]         DGRAM                       10643 
+unix  3      [ ]         SEQPACKET  CONNECTED        60536 
+unix  3      [ ]         STREAM     CONNECTED        11663 
+unix  3      [ ]         STREAM     CONNECTED        23529 
+unix  3      [ ]         STREAM     CONNECTED        24062 
+unix  2      [ ]         DGRAM                        8221 
+unix  3      [ ]         SEQPACKET  CONNECTED        23884 
+unix  2      [ ]         DGRAM                       71299 
+unix  3      [ ]         SEQPACKET  CONNECTED        15134 
+unix  3      [ ]         STREAM     CONNECTED         1825 
+unix  3      [ ]         SEQPACKET  CONNECTED        13519 
+unix  3      [ ]         SEQPACKET  CONNECTED         8341 
+unix  3      [ ]         STREAM     CONNECTED        33468 
+unix  3      [ ]         STREAM     CONNECTED         8611 @/data/misc/bluedroid/.voice_ctrl
+unix  3      [ ]         SEQPACKET  CONNECTED        45878 
+unix  3      [ ]         SEQPACKET  CONNECTED        69585 
+unix  2      [ ]         DGRAM                       67402 
+unix  2      [ ]         DGRAM                       67793 
+unix  3      [ ]         STREAM     CONNECTED        35207 
+unix  3      [ ]         SEQPACKET  CONNECTED        12115 
+unix  2      [ ]         DGRAM                        2829 
+unix  3      [ ]         SEQPACKET  CONNECTED        14123 
+unix  3      [ ]         STREAM     CONNECTED        15621 
+unix  3      [ ]         SEQPACKET  CONNECTED        47743 
+unix  3      [ ]         SEQPACKET  CONNECTED        22615 
+unix  2      [ ]         DGRAM                       16934 
+unix  2      [ ]         DGRAM                        7840 
+unix  3      [ ]         SEQPACKET  CONNECTED        23935 
+unix  3      [ ]         STREAM     CONNECTED        21171 
+unix  2      [ ]         DGRAM                         993 
+unix  3      [ ]         STREAM     CONNECTED        22032 
+unix  3      [ ]         SEQPACKET  CONNECTED        13520 
+unix  2      [ ]         DGRAM                         700 
+unix  3      [ ]         STREAM     CONNECTED        14607 /dev/socket/zygote
+unix  3      [ ]         SEQPACKET  CONNECTED        15409 
+unix  3      [ ]         SEQPACKET  CONNECTED        69381 
+unix  3      [ ]         SEQPACKET  CONNECTED         1198 
+unix  3      [ ]         STREAM     CONNECTED        35287 
+unix  3      [ ]         STREAM     CONNECTED        33420 
+unix  2      [ ]         DGRAM                       24526 
+unix  3      [ ]         SEQPACKET  CONNECTED        15581 
+unix  3      [ ]         SEQPACKET  CONNECTED        47670 
+unix  2      [ ]         DGRAM                       17382 
+unix  3      [ ]         STREAM     CONNECTED        21933 
+unix  3      [ ]         STREAM     CONNECTED        76408 
+unix  3      [ ]         STREAM     CONNECTED        33440 
+unix  3      [ ]         SEQPACKET  CONNECTED        29321 
+unix  3      [ ]         SEQPACKET  CONNECTED        15042 
+unix  3      [ ]         STREAM     CONNECTED        76409 
+unix  3      [ ]         STREAM     CONNECTED        33417 
+unix  3      [ ]         STREAM     CONNECTED        32628 
+unix  3      [ ]         SEQPACKET  CONNECTED        23887 
+unix  3      [ ]         STREAM     CONNECTED         8427 
+unix  2      [ ]         DGRAM                        2405 
+unix  3      [ ]         STREAM     CONNECTED          213 
+unix  3      [ ]         STREAM     CONNECTED        35264 
+unix  3      [ ]         SEQPACKET  CONNECTED        15413 
+unix  3      [ ]         SEQPACKET  CONNECTED        13245 
+unix  2      [ ]         DGRAM                       16482 
+unix  2      [ ]         DGRAM                       10729 
+unix  3      [ ]         SEQPACKET  CONNECTED        60535 
+unix  3      [ ]         STREAM     CONNECTED        35202 
+unix  2      [ ]         DGRAM                        9363 
+unix  3      [ ]         SEQPACKET  CONNECTED        69581 
+unix  2      [ ]         DGRAM                        1996 
+unix  3      [ ]         STREAM     CONNECTED        21408 
+unix  3      [ ]         STREAM     CONNECTED        15618 
+unix  3      [ ]         SEQPACKET  CONNECTED        22613 
+unix  3      [ ]         SEQPACKET  CONNECTED        29323 
+unix  3      [ ]         STREAM     CONNECTED        24061 
+unix  3      [ ]         SEQPACKET  CONNECTED        15043 
+unix  3      [ ]         SEQPACKET  CONNECTED        13129 
+unix  3      [ ]         STREAM     CONNECTED         1826 
+unix  2      [ ]         DGRAM                         901 
+unix  2      [ ]         DGRAM                        2683 
+unix  3      [ ]         SEQPACKET  CONNECTED        69588 
+unix  3      [ ]         STREAM     CONNECTED        34108 
+unix  3      [ ]         SEQPACKET  CONNECTED        45879 
+unix  3      [ ]         STREAM     CONNECTED        33421 
+unix  3      [ ]         SEQPACKET  CONNECTED        15133 
+unix  3      [ ]         SEQPACKET  CONNECTED        22616 
+unix  3      [ ]         SEQPACKET  CONNECTED        68480 
+unix  2      [ ]         DGRAM                       71981 
+unix  3      [ ]         SEQPACKET  CONNECTED        47739 
+unix  2      [ ]         DGRAM                       11019 
+unix  3      [ ]         STREAM     CONNECTED        24833 
+unix  3      [ ]         STREAM     CONNECTED        23516 
+unix  3      [ ]         STREAM     CONNECTED        13188 /dev/socket/netd
+unix  3      [ ]         SEQPACKET  CONNECTED        21352 
+unix  2      [ ]         DGRAM                       14080 
+unix  3      [ ]         STREAM     CONNECTED        15625 
+unix  2      [ ]         DGRAM                        7719 
+unix  3      [ ]         SEQPACKET  CONNECTED        60537 
+unix  3      [ ]         STREAM     CONNECTED        22144 
+unix  2      [ ]         DGRAM                        9160 
+unix  3      [ ]         SEQPACKET  CONNECTED        69384 
+unix  2      [ ]         DGRAM                        7811 
+unix  3      [ ]         STREAM     CONNECTED        15662 
+unix  3      [ ]         SEQPACKET  CONNECTED        11135 
+unix  3      [ ]         STREAM     CONNECTED         8430 
+unix  2      [ ]         DGRAM                         720 
+unix  3      [ ]         SEQPACKET  CONNECTED        15406 
+unix  2      [ ]         DGRAM                        9567 
+unix  3      [ ]         SEQPACKET  CONNECTED        69383 
+unix  3      [ ]         SEQPACKET  CONNECTED         1200 
+unix  3      [ ]         SEQPACKET  CONNECTED        45874 
+unix  3      [ ]         STREAM     CONNECTED        33467 
+unix  3      [ ]         STREAM     CONNECTED        33418 
+unix  2      [ ]         DGRAM                       23961 
+unix  3      [ ]         SEQPACKET  CONNECTED        16557 
+unix  3      [ ]         SEQPACKET  CONNECTED        13185 
+unix  2      [ ]         DGRAM                       62983 
+unix  3      [ ]         STREAM     CONNECTED        33439 
+unix  3      [ ]         STREAM     CONNECTED        15655 
+unix  3      [ ]         STREAM     CONNECTED         8610 
+unix  3      [ ]         STREAM     CONNECTED        35286 
+unix  2      [ ]         DGRAM                       22071 
+unix  3      [ ]         SEQPACKET  CONNECTED        15410 
+unix  3      [ ]         STREAM     CONNECTED        76411 
+unix  3      [ ]         SEQPACKET  CONNECTED        15044 
+unix  3      [ ]         SEQPACKET  CONNECTED         1197 
+unix  3      [ ]         SEQPACKET  CONNECTED        69382 
+unix  2      [ ]         DGRAM                       31375 
+unix  3      [ ]         STREAM     CONNECTED        14606 
+unix  3      [ ]         STREAM     CONNECTED        15429 
+unix  2      [ ]         DGRAM                       11726 
+unix  2      [ ]         DGRAM                        9358 
+unix  2      [ ]         DGRAM                         723 
+unix  3      [ ]         SEQPACKET  CONNECTED        24613 
+unix  3      [ ]         STREAM     CONNECTED        22031 
+unix  3      [ ]         STREAM     CONNECTED         8426 
+unix  3      [ ]         STREAM     CONNECTED        33429 
+unix  2      [ ]         DGRAM                       11752 
+unix  3      [ ]         SEQPACKET  CONNECTED        13246 
+unix  2      [ ]         DGRAM                        2408 
+unix  3      [ ]         STREAM     CONNECTED        78931 
+unix  3      [ ]         SEQPACKET  CONNECTED        69583 
+--- FIM (exit=0) ---

@@ -1,0 +1,16 @@
+total 0
+drwxr-xr-x 2 root root 300 2017-12-31 22:00 .
+drwxr-xr-x 3 root root 400 2017-12-31 22:00 ..
+lrwxrwxrwx 1 root root  20 2017-12-31 22:00 cache -> /dev/block/mmcblk0p6
+lrwxrwxrwx 1 root root  21 2017-12-31 22:00 data -> /dev/block/mmcblk0p13
+lrwxrwxrwx 1 root root  20 2017-12-31 22:00 frp -> /dev/block/mmcblk0p1
+lrwxrwxrwx 1 root root  20 2017-12-31 22:00 impdata -> /dev/block/mmcblk0p5
+lrwxrwxrwx 1 root root  20 2017-12-31 22:00 misc -> /dev/block/mmcblk0p2
+lrwxrwxrwx 1 root root  20 2017-12-31 22:00 optee_armtz -> /dev/block/mmcblk0p4
+lrwxrwxrwx 1 root root  20 2017-12-31 22:00 persist -> /dev/block/mmcblk0p8
+lrwxrwxrwx 1 root root  20 2017-12-31 22:00 res -> /dev/block/mmcblk0p3
+lrwxrwxrwx 1 root root  20 2017-12-31 22:00 rtdata -> /dev/block/mmcblk0p9
+lrwxrwxrwx 1 root root  21 2017-12-31 22:00 system -> /dev/block/mmcblk0p12
+lrwxrwxrwx 1 root root  21 2017-12-31 22:00 tclconfig -> /dev/block/mmcblk0p10
+lrwxrwxrwx 1 root root  20 2017-12-31 22:00 userdata -> /dev/block/mmcblk0p7
+lrwxrwxrwx 1 root root  21 2017-12-31 22:00 vendor -> /dev/block/mmcblk0p11

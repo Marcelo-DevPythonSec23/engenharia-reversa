@@ -1,0 +1,43 @@
+Name:	HwBinder:228_2
+State:	S (sleeping)
+Tgid:	228
+Ngid:	0
+Pid:	368
+PPid:	1
+TracerPid:	0
+Uid:	1041	1041	1041	1041
+Gid:	1005	1005	1005	1005
+FDSize:	256
+Groups:	1006 1013 1026 1031 3001 3002 3003 3007 
+VmPeak:	   53032 kB
+VmSize:	   53032 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   13716 kB
+VmRSS:	    1100 kB
+VmData:	   26692 kB
+VmStk:	     136 kB
+VmExe:	      16 kB
+VmLib:	   16728 kB
+VmPTE:	      82 kB
+VmPMD:	       0 kB
+VmSwap:	    2460 kB
+Threads:	22
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	0000000440008cf8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	310
+nonvoluntary_ctxt_switches:	146

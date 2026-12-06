@@ -1,0 +1,43 @@
+Name:	m.tcl.bi:remote
+State:	S (sleeping)
+Tgid:	1732
+Ngid:	0
+Pid:	1732
+PPid:	224
+TracerPid:	0
+Uid:	10065	10065	10065	10065
+Gid:	10065	10065	10065	10065
+FDSize:	256
+Groups:	1007 3003 9997 20065 50065 
+VmPeak:	 1100204 kB
+VmSize:	 1055680 kB
+VmLck:	      40 kB
+VmPin:	       0 kB
+VmHWM:	  104748 kB
+VmRSS:	   30332 kB
+VmData:	  231852 kB
+VmStk:	    8196 kB
+VmExe:	      24 kB
+VmLib:	   97320 kB
+VmPTE:	     336 kB
+VmPMD:	       0 kB
+VmSwap:	   17512 kB
+Threads:	39
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000001204
+SigIgn:	0000000000000001
+SigCgt:	00000006400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000000000000000
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	489
+nonvoluntary_ctxt_switches:	805

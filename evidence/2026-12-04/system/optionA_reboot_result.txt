@@ -1,0 +1,5 @@
+# 2026-12-04T18:18:31-03:00 — Opcao A executada
+# adb reboot bootloader enviado 18:16:40
+# resultado: bootreason=bootloader; sys.boot_completed=1; IP 192.168.1.29 (mesmo MAC); adb device restaurado em <30s
+# fastboot (platform-tools 37.0.3): NENHUM dispositivo no host — fastboot exige USB, sessao atual e Wi-Fi
+# conclusao: reboot nao expoe interface de rede; caminho fastboot depende de cabo USB ate o host

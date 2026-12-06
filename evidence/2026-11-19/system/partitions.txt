@@ -1,0 +1,4 @@
+# capturado_em: 2026-11-19T02:16:34-03:00
+# comando: adb shell cat /proc/partitions
+--- INICIO ---
+cat: /proc/partitions: Permission denied

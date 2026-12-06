@@ -1,0 +1,43 @@
+Name:	sitatvservice
+State:	S (sleeping)
+Tgid:	293
+Ngid:	0
+Pid:	293
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	1000 1005 1010 1023 3009 
+VmPeak:	  226692 kB
+VmSize:	  226164 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   61508 kB
+VmRSS:	    3720 kB
+VmData:	  160820 kB
+VmStk:	     136 kB
+VmExe:	   18672 kB
+VmLib:	   26528 kB
+VmPTE:	     258 kB
+VmPMD:	       0 kB
+VmSwap:	   33340 kB
+Threads:	147
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	0000000440008cf8
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	0
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	2418
+nonvoluntary_ctxt_switches:	1040

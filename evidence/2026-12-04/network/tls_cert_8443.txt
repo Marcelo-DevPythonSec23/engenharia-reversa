@@ -1,0 +1,4 @@
+serial=48750937963768E2
+sha256 Fingerprint=7E:A8:36:EB:7F:FC:E9:F3:BA:29:A5:42:98:2F:5C:19:D7:31:4B:EC:26:B3:F5:8B:3E:5E:2A:9B:84:F1:B8:C3
+X509v3 Key Usage: 
+    Digital Signature

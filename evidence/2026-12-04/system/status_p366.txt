@@ -1,0 +1,43 @@
+Name:	mediaextractor
+State:	S (sleeping)
+Tgid:	366
+Ngid:	0
+Pid:	366
+PPid:	1
+TracerPid:	0
+Uid:	1040	1040	1040	1040
+Gid:	1026	1026	1026	1026
+FDSize:	256
+Groups:	1013 1015 1023 1031 
+VmPeak:	   73308 kB
+VmSize:	   72800 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   16576 kB
+VmRSS:	    1840 kB
+VmData:	   16148 kB
+VmStk:	     136 kB
+VmExe:	      16 kB
+VmLib:	   29076 kB
+VmPTE:	      70 kB
+VmPMD:	       0 kB
+VmSwap:	    2932 kB
+Threads:	4
+SigQ:	0/7493
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	00000004400084f8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+Seccomp:	2
+Cpus_allowed:	f
+Cpus_allowed_list:	0-3
+Mems_allowed:	1
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	116
+nonvoluntary_ctxt_switches:	157
